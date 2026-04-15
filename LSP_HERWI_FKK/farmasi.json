@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1776043880,
+        "nama": "Biogesic",
+        "deskripsi": "Biogesic adalah obat yang bermanfaat untuk menurunkan demam dan meredakan nyeri, seperti nyeri otot, nyeri haid, sakit kepala, atau sakit gigi",
+        "foto": "https://assets.unilab.com.ph/uploads/Common/Products/Biogesic/Biogesic-Tablet-Product-Shot-New.jpg",
+        "kategori": "Tablet"
+    },
+    {
+        "id": 1776044314,
+        "nama": "OBH Combi Sirup",
+        "deskripsi": "OBH Combi adalah obat yang digunakan untuk meredakan gejala batuk dan flu. Obat ini biasanya digunakan untuk mengatasi batuk yang disertai dengan gejala flu seperti hidung tersumbat, sakit tenggorokan, atau demam ringan.",
+        "foto": "https://asset-a.grid.id/crop/25x210:878x737/945x630/photo/2022/11/28/3a608b41324ab05d4af1b02bf1cbf959-20221128110011.jpeg",
+        "kategori": "Sirup"
+    },
+    {
+        "id": 1776044399,
+        "nama": "Imboost Vitamin",
+        "deskripsi": "Imboost adalah suplemen yang bermanfaat untuk meningkatkan daya tahan tubuh dan memperkuat sistem kekebalan tubuh. Suplemen ini membantu melindungi tubuh dari berbagai penyakit, menghambat perkembangan virus.",
+        "foto": "https://images.tokopedia.net/img/JFrBQq/2022/9/23/e66b9376-7b75-4f25-ad2a-3a83759e661e.jpg",
+        "kategori": "Tablet"
+    }
+]
